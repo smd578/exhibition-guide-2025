@@ -121,6 +121,16 @@ footer {
     margin-top: 20px;
     background: #333;
     color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-logo {
+    max-width: 150px; /* 이미지 최대 너비 설정 */
+    height: auto;
+    margin-bottom: 10px; /* 로고와 텍스트 사이 간격 */
 }
 
 /* 모바일 최적화 */
