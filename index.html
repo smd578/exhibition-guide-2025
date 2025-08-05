@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025년 국제 전시회 가이드</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2025년 국제 전시회 가이드</h1>
+            <p>로봇, 가구, 자동화 설비 분야의 최신 트렌드를 확인하세요.</p>
+        </header>
+        <main>
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="category-filter">분야별 필터:</label>
+                    <select id="category-filter">
+                        <option value="all">전체</option>
+                        <option value="robot">로봇</option>
+                        <option value="furniture">가구</option>
+                        <option value="automation">자동화</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="continent-filter">대륙별 필터:</label>
+                    <select id="continent-filter">
+                        <option value="all">전체</option>
+                        <option value="asia">아시아</option>
+                        <option value="europe">유럽</option>
+                        <option value="north_america">북미</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <button id="sort-by-date">날짜순 정렬</button>
+                </div>
+                <div class="filter-group">
+                    <input type="checkbox" id="exclude-ended-exhibitions">
+                    <label for="exclude-ended-exhibitions">종료된 전시회 제외</label>
+                </div>
+            </div>
+            <div id="exhibition-list" class="exhibition-list">
+                <!-- 전시회 정보가 여기에 동적으로 추가됩니다. -->
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2025 Exhibition Guide. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
